@@ -1,219 +1,128 @@
-PRIVACY POLICY FOR ARCANE POP
+Privacy Policy
 
-Last Updated: January 4, 2026
+Last Updated: May 11, 2026
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 1. INTRODUCTION
 
-This Privacy Policy describes how Questails Studio ("we", "us", or "our") collects, uses, and shares information when you use the Arcane Pop mobile application (the "App"). We are committed to protecting your privacy and ensuring transparency about our data practices.
+This Privacy Policy describes how Questails Studio ("we", "us", or "our") handles information when you use the Arcane Pop mobile application (the "App").
 
-By using the App, you agree to the collection and use of information in accordance with this policy.
+We are committed to protecting your privacy and being transparent about how the App uses information and third-party services.
+
+By using the App, you agree to this Privacy Policy.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 2. INFORMATION WE COLLECT
+2.1 Google Sign-In and Cloud Save
 
-2.1 Information You Provide
-• The App requires a Google Play Account
-• The App uses Google Play Account for saved data management and will request the local save data for comparisons.
+The App uses Google Sign-In and Google Play Services to provide cloud save functionality and restore gameplay progress across devices.
 
+The App may access:
 
-2.2 Automatically Collected Information
-We automatically collect certain information when you use the App:
+Your Google account identifier for authentication purposes
+Game save data associated with your account
 
-• Device Information
-• Usage Data
+This information is used only for:
 
-This may include:
-• Device type and model
-• Operating system version
-• Unique device identifiers
-• IP address
-• App usage statistics
-• Crash reports and performance data
+Signing into the App
+Saving and restoring game progress
+Maintaining gameplay functionality
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-3. HOW WE USE YOUR INFORMATION
+3. HOW INFORMATION IS USED
 
-We use the collected information for the following purposes:
+Information accessed through the App is used to:
 
-• To provide and maintain the App's functionality
-• To improve and optimize the App's performance
-• To analyze usage patterns and trends
-• To detect, prevent, and address technical issues
-• To provide customer support
-• To send you updates and notifications (if you opt in)
-• To comply with legal obligations
+Provide and maintain App functionality
+Enable cloud save features
+Restore gameplay progress across devices
+Detect and fix technical issues
+Improve stability and performance
+
+We do not sell personal information.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-4. DATA SHARING AND DISCLOSURE
+4. ADVERTISEMENTS
 
-We do not sell or share your personal information with third parties for their marketing purposes.
+The App may display non-personalized advertisements provided by third-party advertising services.
 
-We may share information in the following circumstances:
-
-• With your consent
-• To comply with legal obligations or valid legal processes
-• To protect our rights, privacy, safety, or property
-• In connection with a merger, acquisition, or sale of assets
+These advertisements may be delivered by third-party providers such as AdMob.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 5. THIRD-PARTY SERVICES
 
-The App uses the following third-party services that may collect information:
+The App uses third-party services that may collect information in accordance with their own privacy policies.
 
-• AdMob
-  Privacy Policy: https://support.google.com/admob/answer/6128543
+Google Play Services
 
-• Firebase Analytics
-  Privacy Policy: https://firebase.google.com/support/privacy
+Privacy Policy: https://policies.google.com/privacy
 
-• Google Play Services
-  Privacy Policy: https://policies.google.com/privacy
+AdMob
 
-Each third-party service has its own privacy policy. We encourage you to review their policies.
+Privacy Policy: https://support.google.com/admob/answer/6128543
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-6. DATA SECURITY
-
-We implement industry-standard security measures to protect your information:
-
-• Encryption in Transit
-• Secure Data Storage
-
-Additional security practices:
-• Regular security assessments
-• Secure authentication mechanisms
-• Access controls and monitoring
-• Data minimization practices
-
-However, no method of transmission over the internet or electronic storage is 100% secure. While we strive to protect your information, we cannot guarantee absolute security.
+We encourage users to review the privacy policies of these services.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-7. DATA RETENTION
+6. DATA STORAGE AND SECURITY
 
-We retain your information for as long as your account is active.
+We take reasonable measures to help protect information used by the App.
 
-Specifically:
-• Account information: Retained while your account is active
-• Usage data: Retained for up to 2 years for analytics purposes
-• Crash reports: Retained for up to 90 days
+The App does not directly store personal user information on developer-owned servers. Some information may be processed or stored by third-party services such as Google Play Services or AdMob according to their own systems and policies.
 
-You can request deletion of your data at any time by contacting us.
+While we strive to use commercially reasonable protections, no method of electronic storage or transmission over the internet is completely secure.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-8. YOUR RIGHTS
+7. YOUR CHOICES AND RIGHTS
 
-You have the following rights regarding your personal data:
+You may stop using the App at any time by uninstalling it from your device.
 
-8.1 Access and Portability
-• Request a copy of your personal data
-• Receive your data in a structured, commonly used format
+You may also revoke the App’s access to your Google account through your Google account settings.
 
-8.2 Rectification
-• Request correction of inaccurate or incomplete data
-
-8.3 Deletion
-• Request deletion of your personal data
-
-
-8.4 Objection and Restriction
-• Object to processing of your data
-• Request restriction of processing in certain circumstances
-
-8.5 Withdraw Consent
-• Withdraw consent for data processing at any time
-
-For EU/EEA users (GDPR):
-You have additional rights under the General Data Protection Regulation, including the right to lodge a complaint with your local supervisory authority.
-
-For California users (CCPA):
-You have the right to know what personal information is collected, delete personal information, and opt-out of the sale of personal information (we do not sell personal information).
-
-To exercise any of these rights, contact us at: questailshead@gmail.com
+If you have questions or requests regarding your data, you may contact us at:
+questailshead@gmail.com
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-9. CHILDREN'S PRIVACY (COPPA COMPLIANCE)
+8. CHILDREN'S PRIVACY
 
-The App is designed to be safe for all ages. We do not knowingly collect personal information from children under 13 without parental consent.
+The App is not directed toward children under the age of 13.
 
-If we discover that we have collected personal information from a child under 13 without verified parental consent, we will delete that information immediately.
+We do not knowingly collect personal information from children under 13. If we become aware that personal information from a child under 13 has been collected unintentionally, we will take reasonable steps to delete it.
 
-Parents and guardians can contact us to:
-• Review their child's information
-• Request deletion of their child's information
-• Refuse further collection of their child's information
-
-If you are under 13, please do not provide any personal information through the App.
+Parents or guardians may contact us regarding concerns about children's privacy.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-10. ACCOUNT DELETION
+9. INTERNATIONAL DATA TRANSFERS
 
-The App does not require account registration. If you wish to stop using the App, simply uninstall it from your device. You may also contact us at questailshead@gmail.com to request deletion of any data associated with your device.
+Third-party services used by the App may process or store information on servers located in different countries.
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-11. INTERNATIONAL DATA TRANSFERS
-
-Your information may be transferred to and maintained on servers located outside of your country, where data protection laws may differ. By using the App, you consent to the transfer of your information to these locations.
-
-We ensure appropriate safeguards are in place for international transfers, including:
-• Standard contractual clauses
-• Privacy Shield compliance (where applicable)
-• Adequate data protection measures
+By using the App, you acknowledge that information may be transferred and processed outside your country of residence.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-12. CHANGES TO THIS PRIVACY POLICY
+10. CHANGES TO THIS PRIVACY POLICY
 
-We may update this Privacy Policy from time to time. Changes will be posted on this page with an updated "Last Updated" date.
+We may update this Privacy Policy from time to time.
 
-For material changes:
-• We will notify you via email (if provided)
-• We will display a prominent notice in the App
-• Continued use constitutes acceptance of the updated policy
-
-We encourage you to review this Privacy Policy periodically.
+Any changes will be posted with an updated "Last Updated" date. Continued use of the App after changes are posted constitutes acceptance of the updated Privacy Policy.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-13. CONTACT INFORMATION
+11. CONTACT INFORMATION
 
-If you have any questions, concerns, or requests regarding this Privacy Policy or our data practices, please contact us:
+If you have any questions about this Privacy Policy or the App, please contact:
 
+Questails Studio
 Email: questailshead@gmail.com
-Developer: Questails Studio
-
-
-We will respond to your inquiry within 30 days.
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-14. LEGAL BASIS FOR PROCESSING (GDPR)
-
-For users in the EU/EEA, we process your personal data based on:
-
-• Consent: When you provide explicit consent
-• Contract: To fulfill our obligations to you
-• Legitimate Interests: For analytics and improvement
-• Legal Obligation: To comply with applicable laws
-
-You have the right to withdraw consent at any time.
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-
-15. DO NOT TRACK
-
-Some browsers have a "Do Not Track" feature. Our App does not currently respond to Do Not Track signals. We treat all users consistently in accordance with this Privacy Policy.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
